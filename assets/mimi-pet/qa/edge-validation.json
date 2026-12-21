@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "atlas": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/final/spritesheet.webp",
+  "atlas": "/Users/dingjia/Documents/ChatGPT/规则/output/mimi-rig/final/spritesheet.webp",
   "size": [
     1536,
     1872
   ],
-  "max_green_excess": 0,
+  "max_green_excess": 1,
   "green_excess_pixels_over_2": 0,
   "nonzero_transparent_rgb": 0,
   "rows": {

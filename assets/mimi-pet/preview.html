@@ -106,13 +106,11 @@
       width: 384px;
       height: 416px;
       max-width: 100%;
-      object-fit: contain;
+      display: block;
       user-select: none;
       -webkit-user-drag: none;
-      filter: drop-shadow(0 22px 18px rgba(0, 0, 0, 0.34));
-      transition: transform 160ms ease;
+      image-rendering: auto;
     }
-    #pet-frame.bounce { transform: translateY(-6px) scale(1.02); }
     .pet-shadow {
       position: relative;
       z-index: 0;
@@ -198,7 +196,7 @@
     <div class="stage">
       <section class="pet-card">
         <div class="state-label" id="state-label">发呆 · idle</div>
-        <img id="pet-frame" src="frames/idle/00.png?v=3" width="192" height="208" alt="咪咪桌宠" />
+        <canvas id="pet-frame" width="384" height="416" role="img" aria-label="咪咪桌宠"></canvas>
         <div class="pet-shadow"></div>
         <p class="hint">点击右侧按钮切换动作，或开启自动循环欣赏全部 9 个动作。</p>
       </section>
@@ -206,82 +204,103 @@
         <h2>动作控制</h2>
         <button class="auto-button" id="auto-button">▶ 自动循环展示</button>
         <div class="actions" id="actions"></div>
-        <div class="note">全部 9 个动作已生成并安装到桌面助手，含 <b>running</b>（工作专注）。绿幕边缘已逐帧去溢色，透明背景无蓝边 / 绿边，所有帧均为 192×208。</div>
+        <div class="note">全部 9 个动作已生成并安装。预览与 Codex 应用一致：单张图集整帧切换，节奏为官方硬编码的 110–320ms（约 6–9fps），因此动作本身带节拍感；绿幕边缘已逐帧去溢色，无蓝边 / 绿边。</div>
       </aside>
     </div>
   </div>
   <script>
     const states = [
-      { id: "idle", label: "发呆", icon: "😺", durations: [280, 110, 110, 140, 140, 320] },
-      { id: "running-right", label: "向右小跑", icon: "🐾", durations: [120, 120, 120, 120, 120, 120, 120, 220] },
-      { id: "running-left", label: "向左小跑", icon: "🐾", durations: [120, 120, 120, 120, 120, 120, 120, 220] },
-      { id: "waving", label: "抬爪挥挥", icon: "👋", durations: [140, 140, 140, 280] },
-      { id: "jumping", label: "开心跳跃", icon: "✨", durations: [140, 140, 140, 140, 280] },
-      { id: "failed", label: "委屈垂耳", icon: "🥺", durations: [140, 140, 140, 140, 140, 140, 140, 240] },
-      { id: "waiting", label: "等你指令", icon: "🙋", durations: [150, 150, 150, 150, 150, 260] },
-      { id: "running", label: "工作专注", icon: "💻", durations: [120, 120, 120, 120, 120, 220] },
-      { id: "review", label: "认真检查", icon: "🔍", durations: [150, 150, 150, 150, 150, 280] }
+      { id: "idle", label: "发呆", icon: "😺", row: 0, durations: [280, 110, 110, 140, 140, 320] },
+      { id: "running-right", label: "向右小跑", icon: "🐾", row: 1, durations: [120, 120, 120, 120, 120, 120, 120, 220] },
+      { id: "running-left", label: "向左小跑", icon: "🐾", row: 2, durations: [120, 120, 120, 120, 120, 120, 120, 220] },
+      { id: "waving", label: "抬爪挥挥", icon: "👋", row: 3, durations: [140, 140, 140, 280] },
+      { id: "jumping", label: "开心跳跃", icon: "✨", row: 4, durations: [140, 140, 140, 140, 280] },
+      { id: "failed", label: "委屈垂耳", icon: "🥺", row: 5, durations: [140, 140, 140, 140, 140, 140, 140, 240] },
+      { id: "waiting", label: "等你指令", icon: "🙋", row: 6, durations: [150, 150, 150, 150, 150, 260] },
+      { id: "running", label: "工作专注", icon: "💻", row: 7, durations: [120, 120, 120, 120, 120, 220] },
+      { id: "review", label: "认真检查", icon: "🔍", row: 8, durations: [150, 150, 150, 150, 150, 280] }
     ];
-    const frame = document.getElementById("pet-frame");
+    const CELL_W = 192, CELL_H = 208;
+    const canvas = document.getElementById("pet-frame");
+    const ctx = canvas.getContext("2d", { alpha: true });
     const label = document.getElementById("state-label");
     const actionsEl = document.getElementById("actions");
     const autoBtn = document.getElementById("auto-button");
+
+    let sheet = null;
+    let sheetReady = false;
     let currentState = states[0];
     let frameIndex = 0;
-    let timer = null;
+    let rafId = 0;
+    let nextAt = 0;
     let autoMode = false;
     let autoIndex = 0;
+    let autoDeadline = 0;
 
-    function pathFor(stateId, index) {
-      return `frames/${stateId}/${String(index).padStart(2, "0")}.png?v=3`;
+    function drawFrame(index) {
+      if (!sheetReady) return;
+      const w = canvas.clientWidth || 384;
+      const h = canvas.clientHeight || 416;
+      ctx.clearRect(0, 0, w, h);
+      ctx.imageSmoothingEnabled = true;
+      ctx.imageSmoothingQuality = "high";
+      ctx.drawImage(
+        sheet,
+        index * CELL_W, currentState.row * CELL_H, CELL_W, CELL_H,
+        0, 0, w, h
+      );
+      canvas.setAttribute("aria-label", `咪咪 - ${currentState.label}`);
     }
 
-    function stopLoops() {
-      if (timer) { clearTimeout(timer); timer = null; }
+    function syncButtons() {
+      document.querySelectorAll(".action").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.state === currentState.id);
+      });
     }
 
     function showState(state, keepAuto = false) {
       currentState = state;
       frameIndex = 0;
-      stopLoops();
       label.textContent = `${state.label} · ${state.id}`;
-      frame.src = pathFor(state.id, 0);
-      frame.alt = `咪咪 - ${state.label}`;
-      document.querySelectorAll(".action").forEach(btn => {
-        btn.classList.toggle("active", btn.dataset.state === state.id);
-      });
+      syncButtons();
       if (!keepAuto) {
         autoMode = false;
+        autoDeadline = 0;
         autoBtn.classList.remove("on");
         autoBtn.textContent = "▶ 自动循环展示";
       }
-      scheduleNext();
+      drawFrame(0);
+      const now = performance.now();
+      nextAt = now + state.durations[0];
+      if (autoMode) {
+        autoDeadline = now + (state.id === "idle" ? 2600 : 2000);
+      }
     }
 
-    function scheduleNext() {
-      stopLoops();
-      if (currentState.missing) return;
-      const delay = currentState.durations[frameIndex % currentState.durations.length];
-      timer = setTimeout(() => {
+    function tick(now) {
+      if (now >= nextAt) {
+        const displayed = frameIndex;
+        drawFrame(displayed);
         frameIndex = (frameIndex + 1) % currentState.durations.length;
-        frame.src = pathFor(currentState.id, frameIndex);
-        if (currentState.id === "jumping") {
-          frame.classList.remove("bounce");
-          requestAnimationFrame(() => frame.classList.add("bounce"));
-          setTimeout(() => frame.classList.remove("bounce"), 160);
-        }
-        scheduleNext();
-      }, delay);
+        const delay = currentState.durations[displayed];
+        nextAt = now - nextAt > 500 ? now + delay : nextAt + delay;
+      }
+      if (autoMode && now >= autoDeadline) {
+        const playable = states.filter(s => !s.missing);
+        autoIndex = (autoIndex + 1) % playable.length;
+        showState(playable[autoIndex], true);
+      }
+      rafId = requestAnimationFrame(tick);
     }
 
-    function nextAuto() {
-      if (!autoMode) return;
-      const playable = states.filter(s => !s.missing);
-      let next = playable[autoIndex % playable.length];
-      autoIndex += 1;
-      showState(next, true);
-      const hold = next.id === "idle" ? 2600 : 2000;
-      timer = setTimeout(nextAuto, hold);
+    function resizeCanvas() {
+      const dpr = Math.min(window.devicePixelRatio || 1, 3);
+      const w = canvas.clientWidth || 384;
+      const h = canvas.clientHeight || 416;
+      canvas.width = Math.round(w * dpr);
+      canvas.height = Math.round(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      drawFrame(frameIndex);
     }
 
     autoBtn.addEventListener("click", () => {
@@ -289,10 +308,10 @@
       if (autoMode) {
         autoBtn.classList.add("on");
         autoBtn.textContent = "⏸ 停止自动循环";
+        const playable = states.filter(s => !s.missing);
         autoIndex = 0;
-        nextAuto();
+        showState(playable[0], true);
       } else {
-        stopLoops();
         autoBtn.classList.remove("on");
         autoBtn.textContent = "▶ 自动循环展示";
         showState(currentState, false);
@@ -303,7 +322,7 @@
       const btn = document.createElement("button");
       btn.className = "action";
       btn.dataset.state = state.id;
-      btn.innerHTML = `${state.icon} ${state.label}<small>${state.missing ? "未生成" : state.durations.length + " 帧"}</small>`;
+      btn.innerHTML = `${state.icon} ${state.label}<small>${state.durations.length} 帧</small>`;
       btn.disabled = Boolean(state.missing);
       btn.addEventListener("click", () => {
         autoMode = false;
@@ -314,7 +333,20 @@
       actionsEl.appendChild(btn);
     });
 
-    showState(states[0], false);
+    let resizeTimer = 0;
+    window.addEventListener("resize", () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(resizeCanvas, 120);
+    });
+
+    sheet = new Image();
+    sheet.onload = () => {
+      sheetReady = true;
+      resizeCanvas();
+      showState(states[0], false);
+      rafId = requestAnimationFrame(tick);
+    };
+    sheet.src = "spritesheet.webp?v=7";
   </script>
 </body>
 </html>
