@@ -1,0 +1,4 @@
+visual_qa=pass
+qa_note=All nine rows preserve the same white blue-eyed cat identity, palette, clean transparent edges, uncropped spacing, and coherent state-specific motion with no neon speckles or forbidden effects.
+repair_rows=none
+repair_notes=none

@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "atlas": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/final/spritesheet.webp",
+  "size": [
+    1536,
+    1872
+  ],
+  "max_green_excess": 0,
+  "green_excess_pixels_over_2": 0,
+  "nonzero_transparent_rgb": 0,
+  "rows": {
+    "idle": {
+      "expected_frames": 6,
+      "filled_frames": 6
+    },
+    "running-right": {
+      "expected_frames": 8,
+      "filled_frames": 8
+    },
+    "running-left": {
+      "expected_frames": 8,
+      "filled_frames": 8
+    },
+    "waving": {
+      "expected_frames": 4,
+      "filled_frames": 4
+    },
+    "jumping": {
+      "expected_frames": 5,
+      "filled_frames": 5
+    },
+    "failed": {
+      "expected_frames": 8,
+      "filled_frames": 8
+    },
+    "waiting": {
+      "expected_frames": 6,
+      "filled_frames": 6
+    },
+    "running": {
+      "expected_frames": 6,
+      "filled_frames": 6
+    },
+    "review": {
+      "expected_frames": 6,
+      "filled_frames": 6
+    }
+  },
+  "errors": []
+}

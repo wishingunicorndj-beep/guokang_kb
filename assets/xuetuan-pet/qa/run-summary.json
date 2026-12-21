@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "pet_id": "xuetuan",
+  "display_name": "雪团",
+  "version": "v2",
+  "completed_at": "2026-12-18T15:37:35Z",
+  "run_dir": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run",
+  "package_dir": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet",
+  "installed_pet_dir": "/Users/dingjia/.codex/pets/xuetuan",
+  "preview_url": "http://127.0.0.1:8765/preview.html?v=3",
+  "generation": {
+    "primary_generation_skill": "$imagegen",
+    "chroma_key": "#00FF00",
+    "mirrored_row": "running-left",
+    "mirrored_from": "running-right"
+  },
+  "atlas": {
+    "file": "spritesheet.webp",
+    "width": 1536,
+    "height": 1872,
+    "columns": 8,
+    "rows": 9,
+    "cell_width": 192,
+    "cell_height": 208,
+    "lossless_webp": true
+  },
+  "rows": [
+    { "row": 0, "state": "idle", "frames": 6 },
+    { "row": 1, "state": "running-right", "frames": 8 },
+    { "row": 2, "state": "running-left", "frames": 8 },
+    { "row": 3, "state": "waving", "frames": 4 },
+    { "row": 4, "state": "jumping", "frames": 5 },
+    { "row": 5, "state": "failed", "frames": 8 },
+    { "row": 6, "state": "waiting", "frames": 6 },
+    { "row": 7, "state": "running", "frames": 6 },
+    { "row": 8, "state": "review", "frames": 6 }
+  ],
+  "frame_count": 57,
+  "quality": {
+    "extraction_method": "stable-slots",
+    "despill": {
+      "dropped_low_alpha_fringe_pixels": 32556,
+      "recolored_low_alpha_pixels": 102,
+      "despilled_pixels": 13585,
+      "max_green_excess_before": 57,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 56
+    },
+    "inspect_frames_ok": true,
+    "inspect_errors": [],
+    "atlas_validation_ok": true,
+    "atlas_validation_errors": [],
+    "atlas_validation_warnings": [],
+    "edge_validation_ok": true,
+    "max_green_excess_in_final_atlas": 0,
+    "green_excess_pixels_over_2": 0,
+    "nonzero_transparent_rgb": 0,
+    "visual_qa": "pass",
+    "visual_qa_note": "All nine rows preserve the same white blue-eyed cat identity, palette, clean transparent edges, uncropped spacing, and coherent state-specific motion with no neon speckles or forbidden effects."
+  }
+}

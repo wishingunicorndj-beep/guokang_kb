@@ -1,0 +1,582 @@
+{
+  "frames_root": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames",
+  "frame_count": 57,
+  "dropped_fringe_pixels": 32556,
+  "recolored_fringe_pixels": 102,
+  "despilled_pixels": 13585,
+  "max_green_excess_before": 57,
+  "max_green_excess_after": 0,
+  "max_low_alpha_spread_after": 56,
+  "frames": [
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/failed/00.png",
+      "visible_pixels": 19817,
+      "dropped_fringe_pixels": 535,
+      "recolored_fringe_pixels": 0,
+      "despilled_pixels": 12,
+      "max_green_excess_before": 18,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 30
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/failed/01.png",
+      "visible_pixels": 19410,
+      "dropped_fringe_pixels": 514,
+      "recolored_fringe_pixels": 3,
+      "despilled_pixels": 10,
+      "max_green_excess_before": 16,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 30
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/failed/02.png",
+      "visible_pixels": 19364,
+      "dropped_fringe_pixels": 485,
+      "recolored_fringe_pixels": 2,
+      "despilled_pixels": 9,
+      "max_green_excess_before": 21,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 30
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/failed/03.png",
+      "visible_pixels": 19121,
+      "dropped_fringe_pixels": 458,
+      "recolored_fringe_pixels": 1,
+      "despilled_pixels": 6,
+      "max_green_excess_before": 14,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 30
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/failed/04.png",
+      "visible_pixels": 19354,
+      "dropped_fringe_pixels": 508,
+      "recolored_fringe_pixels": 2,
+      "despilled_pixels": 8,
+      "max_green_excess_before": 28,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 30
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/failed/05.png",
+      "visible_pixels": 19384,
+      "dropped_fringe_pixels": 495,
+      "recolored_fringe_pixels": 1,
+      "despilled_pixels": 9,
+      "max_green_excess_before": 22,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 30
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/failed/06.png",
+      "visible_pixels": 19777,
+      "dropped_fringe_pixels": 531,
+      "recolored_fringe_pixels": 2,
+      "despilled_pixels": 4,
+      "max_green_excess_before": 14,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 29
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/failed/07.png",
+      "visible_pixels": 20061,
+      "dropped_fringe_pixels": 538,
+      "recolored_fringe_pixels": 3,
+      "despilled_pixels": 1,
+      "max_green_excess_before": 12,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 29
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/idle/00.png",
+      "visible_pixels": 17856,
+      "dropped_fringe_pixels": 574,
+      "recolored_fringe_pixels": 1,
+      "despilled_pixels": 11,
+      "max_green_excess_before": 23,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 30
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/idle/01.png",
+      "visible_pixels": 17807,
+      "dropped_fringe_pixels": 557,
+      "recolored_fringe_pixels": 1,
+      "despilled_pixels": 3,
+      "max_green_excess_before": 0,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 28
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/idle/02.png",
+      "visible_pixels": 18053,
+      "dropped_fringe_pixels": 551,
+      "recolored_fringe_pixels": 3,
+      "despilled_pixels": 7,
+      "max_green_excess_before": 15,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 29
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/idle/03.png",
+      "visible_pixels": 18089,
+      "dropped_fringe_pixels": 552,
+      "recolored_fringe_pixels": 1,
+      "despilled_pixels": 7,
+      "max_green_excess_before": 20,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 28
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/idle/04.png",
+      "visible_pixels": 18366,
+      "dropped_fringe_pixels": 561,
+      "recolored_fringe_pixels": 3,
+      "despilled_pixels": 11,
+      "max_green_excess_before": 23,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 30
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/idle/05.png",
+      "visible_pixels": 18025,
+      "dropped_fringe_pixels": 545,
+      "recolored_fringe_pixels": 1,
+      "despilled_pixels": 5,
+      "max_green_excess_before": 23,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 29
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/jumping/00.png",
+      "visible_pixels": 9142,
+      "dropped_fringe_pixels": 514,
+      "recolored_fringe_pixels": 2,
+      "despilled_pixels": 266,
+      "max_green_excess_before": 28,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 29
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/jumping/01.png",
+      "visible_pixels": 10683,
+      "dropped_fringe_pixels": 591,
+      "recolored_fringe_pixels": 0,
+      "despilled_pixels": 350,
+      "max_green_excess_before": 20,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 28
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/jumping/02.png",
+      "visible_pixels": 9086,
+      "dropped_fringe_pixels": 518,
+      "recolored_fringe_pixels": 0,
+      "despilled_pixels": 337,
+      "max_green_excess_before": 19,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 28
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/jumping/03.png",
+      "visible_pixels": 9308,
+      "dropped_fringe_pixels": 560,
+      "recolored_fringe_pixels": 0,
+      "despilled_pixels": 362,
+      "max_green_excess_before": 29,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 30
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/jumping/04.png",
+      "visible_pixels": 9812,
+      "dropped_fringe_pixels": 596,
+      "recolored_fringe_pixels": 4,
+      "despilled_pixels": 258,
+      "max_green_excess_before": 15,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 30
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/review/00.png",
+      "visible_pixels": 16458,
+      "dropped_fringe_pixels": 499,
+      "recolored_fringe_pixels": 2,
+      "despilled_pixels": 12,
+      "max_green_excess_before": 25,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 28
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/review/01.png",
+      "visible_pixels": 15790,
+      "dropped_fringe_pixels": 502,
+      "recolored_fringe_pixels": 1,
+      "despilled_pixels": 13,
+      "max_green_excess_before": 18,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 30
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/review/02.png",
+      "visible_pixels": 16764,
+      "dropped_fringe_pixels": 519,
+      "recolored_fringe_pixels": 6,
+      "despilled_pixels": 6,
+      "max_green_excess_before": 23,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 38
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/review/03.png",
+      "visible_pixels": 16317,
+      "dropped_fringe_pixels": 527,
+      "recolored_fringe_pixels": 5,
+      "despilled_pixels": 11,
+      "max_green_excess_before": 25,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 29
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/review/04.png",
+      "visible_pixels": 15537,
+      "dropped_fringe_pixels": 464,
+      "recolored_fringe_pixels": 2,
+      "despilled_pixels": 12,
+      "max_green_excess_before": 23,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 28
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/review/05.png",
+      "visible_pixels": 16810,
+      "dropped_fringe_pixels": 547,
+      "recolored_fringe_pixels": 4,
+      "despilled_pixels": 18,
+      "max_green_excess_before": 28,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 31
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/running/00.png",
+      "visible_pixels": 17627,
+      "dropped_fringe_pixels": 503,
+      "recolored_fringe_pixels": 2,
+      "despilled_pixels": 14,
+      "max_green_excess_before": 25,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 28
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/running/01.png",
+      "visible_pixels": 17393,
+      "dropped_fringe_pixels": 494,
+      "recolored_fringe_pixels": 0,
+      "despilled_pixels": 14,
+      "max_green_excess_before": 20,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 29
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/running/02.png",
+      "visible_pixels": 17618,
+      "dropped_fringe_pixels": 501,
+      "recolored_fringe_pixels": 0,
+      "despilled_pixels": 13,
+      "max_green_excess_before": 23,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 28
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/running/03.png",
+      "visible_pixels": 18074,
+      "dropped_fringe_pixels": 522,
+      "recolored_fringe_pixels": 1,
+      "despilled_pixels": 10,
+      "max_green_excess_before": 16,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 30
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/running/04.png",
+      "visible_pixels": 18108,
+      "dropped_fringe_pixels": 502,
+      "recolored_fringe_pixels": 0,
+      "despilled_pixels": 8,
+      "max_green_excess_before": 26,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 29
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/running/05.png",
+      "visible_pixels": 17909,
+      "dropped_fringe_pixels": 511,
+      "recolored_fringe_pixels": 2,
+      "despilled_pixels": 14,
+      "max_green_excess_before": 20,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 29
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/running-left/00.png",
+      "visible_pixels": 11530,
+      "dropped_fringe_pixels": 591,
+      "recolored_fringe_pixels": 2,
+      "despilled_pixels": 605,
+      "max_green_excess_before": 36,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 30
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/running-left/01.png",
+      "visible_pixels": 11510,
+      "dropped_fringe_pixels": 721,
+      "recolored_fringe_pixels": 0,
+      "despilled_pixels": 753,
+      "max_green_excess_before": 25,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 28
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/running-left/02.png",
+      "visible_pixels": 11495,
+      "dropped_fringe_pixels": 710,
+      "recolored_fringe_pixels": 1,
+      "despilled_pixels": 797,
+      "max_green_excess_before": 20,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 28
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/running-left/03.png",
+      "visible_pixels": 10892,
+      "dropped_fringe_pixels": 633,
+      "recolored_fringe_pixels": 0,
+      "despilled_pixels": 635,
+      "max_green_excess_before": 28,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 28
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/running-left/04.png",
+      "visible_pixels": 10974,
+      "dropped_fringe_pixels": 641,
+      "recolored_fringe_pixels": 1,
+      "despilled_pixels": 644,
+      "max_green_excess_before": 36,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 28
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/running-left/05.png",
+      "visible_pixels": 11449,
+      "dropped_fringe_pixels": 619,
+      "recolored_fringe_pixels": 0,
+      "despilled_pixels": 611,
+      "max_green_excess_before": 28,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 28
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/running-left/06.png",
+      "visible_pixels": 11482,
+      "dropped_fringe_pixels": 678,
+      "recolored_fringe_pixels": 0,
+      "despilled_pixels": 753,
+      "max_green_excess_before": 16,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 30
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/running-left/07.png",
+      "visible_pixels": 11532,
+      "dropped_fringe_pixels": 663,
+      "recolored_fringe_pixels": 2,
+      "despilled_pixels": 702,
+      "max_green_excess_before": 22,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 30
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/running-right/00.png",
+      "visible_pixels": 11530,
+      "dropped_fringe_pixels": 591,
+      "recolored_fringe_pixels": 2,
+      "despilled_pixels": 605,
+      "max_green_excess_before": 36,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 30
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/running-right/01.png",
+      "visible_pixels": 11520,
+      "dropped_fringe_pixels": 717,
+      "recolored_fringe_pixels": 2,
+      "despilled_pixels": 709,
+      "max_green_excess_before": 29,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 29
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/running-right/02.png",
+      "visible_pixels": 11500,
+      "dropped_fringe_pixels": 695,
+      "recolored_fringe_pixels": 0,
+      "despilled_pixels": 787,
+      "max_green_excess_before": 28,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 29
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/running-right/03.png",
+      "visible_pixels": 10892,
+      "dropped_fringe_pixels": 633,
+      "recolored_fringe_pixels": 0,
+      "despilled_pixels": 635,
+      "max_green_excess_before": 28,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 28
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/running-right/04.png",
+      "visible_pixels": 10969,
+      "dropped_fringe_pixels": 609,
+      "recolored_fringe_pixels": 1,
+      "despilled_pixels": 661,
+      "max_green_excess_before": 28,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 28
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/running-right/05.png",
+      "visible_pixels": 11449,
+      "dropped_fringe_pixels": 619,
+      "recolored_fringe_pixels": 0,
+      "despilled_pixels": 611,
+      "max_green_excess_before": 28,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 28
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/running-right/06.png",
+      "visible_pixels": 11475,
+      "dropped_fringe_pixels": 646,
+      "recolored_fringe_pixels": 1,
+      "despilled_pixels": 745,
+      "max_green_excess_before": 57,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 30
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/running-right/07.png",
+      "visible_pixels": 11532,
+      "dropped_fringe_pixels": 663,
+      "recolored_fringe_pixels": 2,
+      "despilled_pixels": 702,
+      "max_green_excess_before": 22,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 30
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/waiting/00.png",
+      "visible_pixels": 17467,
+      "dropped_fringe_pixels": 498,
+      "recolored_fringe_pixels": 6,
+      "despilled_pixels": 8,
+      "max_green_excess_before": 28,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 28
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/waiting/01.png",
+      "visible_pixels": 17507,
+      "dropped_fringe_pixels": 486,
+      "recolored_fringe_pixels": 2,
+      "despilled_pixels": 6,
+      "max_green_excess_before": 14,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 30
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/waiting/02.png",
+      "visible_pixels": 18049,
+      "dropped_fringe_pixels": 509,
+      "recolored_fringe_pixels": 2,
+      "despilled_pixels": 9,
+      "max_green_excess_before": 10,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 28
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/waiting/03.png",
+      "visible_pixels": 18026,
+      "dropped_fringe_pixels": 508,
+      "recolored_fringe_pixels": 6,
+      "despilled_pixels": 17,
+      "max_green_excess_before": 16,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 31
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/waiting/04.png",
+      "visible_pixels": 17779,
+      "dropped_fringe_pixels": 516,
+      "recolored_fringe_pixels": 1,
+      "despilled_pixels": 13,
+      "max_green_excess_before": 29,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 30
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/waiting/05.png",
+      "visible_pixels": 17369,
+      "dropped_fringe_pixels": 524,
+      "recolored_fringe_pixels": 2,
+      "despilled_pixels": 12,
+      "max_green_excess_before": 21,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 30
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/waving/00.png",
+      "visible_pixels": 18144,
+      "dropped_fringe_pixels": 716,
+      "recolored_fringe_pixels": 4,
+      "despilled_pixels": 195,
+      "max_green_excess_before": 25,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 28
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/waving/01.png",
+      "visible_pixels": 17867,
+      "dropped_fringe_pixels": 703,
+      "recolored_fringe_pixels": 3,
+      "despilled_pixels": 168,
+      "max_green_excess_before": 28,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 31
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/waving/02.png",
+      "visible_pixels": 18575,
+      "dropped_fringe_pixels": 700,
+      "recolored_fringe_pixels": 4,
+      "despilled_pixels": 178,
+      "max_green_excess_before": 21,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 56
+    },
+    {
+      "file": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run/frames/waving/03.png",
+      "visible_pixels": 18049,
+      "dropped_fringe_pixels": 693,
+      "recolored_fringe_pixels": 3,
+      "despilled_pixels": 203,
+      "max_green_excess_before": 28,
+      "max_green_excess_after": 0,
+      "max_low_alpha_spread_after": 30
+    }
+  ]
+}
