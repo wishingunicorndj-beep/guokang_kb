@@ -1,4 +1,4 @@
-# 雪团桌宠（9/9 完整版 · v2）
+# 咪咪桌宠（9/9 完整版 · v2）
 
 参考提供的 5 岁英短银点猫咪照片重新生成的第二版桌宠：银白色蓬松绒毛、圆脸、粉鼻、大而清澈的蓝眼睛，表情更生动，动作更顺滑。已包含 `pet.json`、完整 `spritesheet.webp`、57 帧透明动作图、总览接触表和动态预览。
 
@@ -18,7 +18,7 @@
 
 ## 文件说明
 
-- `pet.json`：Codex 桌宠配置文件，已与 `spritesheet.webp` 一起安装到 `~/.codex/pets/xuetuan/`。
+- `pet.json`：Codex 桌宠配置文件，已与 `spritesheet.webp` 一起安装到 `~/.codex/pets/mimi/`。
 - `spritesheet.webp`：1536×1872 无损透明图集，8 列 × 9 行，单格 192×208；未使用格完全透明。
 - `frames/<state>/`：57 张 192×208 透明逐帧 PNG。
 - `contact-sheet.png`：9 行全部动作的总览接触表。
@@ -43,7 +43,7 @@
 在包目录下启动静态服务后访问 `preview.html`：
 
 ```bash
-python3 -m http.server 8765 --bind 127.0.0.1 --directory "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet"
+python3 -m http.server 8765 --bind 127.0.0.1 --directory "/Users/dingjia/Documents/ChatGPT/规则/output/mimi-pet"
 ```
 
 打开 `http://127.0.0.1:8765/preview.html`，可切换全部 9 个动作或开启自动循环。
@@ -51,9 +51,9 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory "/Users/dingjia/Documen
 ## 安装位置
 
 ```text
-~/.codex/pets/xuetuan/
+~/.codex/pets/mimi/
 ├── pet.json
 └── spritesheet.webp
 ```
 
-若 Codex 仍显示缓存中的旧版桌宠，重启 Codex 即可加载新版雪团。
+若 Codex 仍显示缓存中的旧版桌宠，重启 Codex 即可加载新版咪咪。

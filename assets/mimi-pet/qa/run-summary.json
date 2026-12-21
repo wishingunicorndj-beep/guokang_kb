@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "pet_id": "xuetuan",
-  "display_name": "雪团",
+  "pet_id": "mimi",
+  "display_name": "咪咪",
   "version": "v2",
   "completed_at": "2026-12-18T15:37:35Z",
-  "run_dir": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet-v2-run",
-  "package_dir": "/Users/dingjia/Documents/ChatGPT/规则/output/xuetuan-pet",
-  "installed_pet_dir": "/Users/dingjia/.codex/pets/xuetuan",
+  "run_dir": "/Users/dingjia/Documents/ChatGPT/规则/output/mimi-pet-v2-run",
+  "package_dir": "/Users/dingjia/Documents/ChatGPT/规则/output/mimi-pet",
+  "installed_pet_dir": "/Users/dingjia/.codex/pets/mimi",
   "preview_url": "http://127.0.0.1:8765/preview.html?v=3",
   "generation": {
     "primary_generation_skill": "$imagegen",

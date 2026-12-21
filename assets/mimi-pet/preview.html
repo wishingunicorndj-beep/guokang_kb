@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>雪团桌宠预览</title>
+  <title>咪咪桌宠预览</title>
   <style>
     :root {
       --ink: #f2f6ff;
@@ -190,7 +190,7 @@
   <div class="shell">
     <header>
       <div>
-        <h1>雪团 · 桌宠动作预览</h1>
+        <h1>咪咪 · 桌宠动作预览</h1>
         <p class="subtitle">5岁英短银点小猫咪，蓝眼睛、银白绒毛、圆脸粉鼻。</p>
       </div>
       <span class="badge"><span class="dot"></span>9/9 动作 · 去边完成</span>
@@ -198,7 +198,7 @@
     <div class="stage">
       <section class="pet-card">
         <div class="state-label" id="state-label">发呆 · idle</div>
-        <img id="pet-frame" src="frames/idle/00.png?v=3" width="192" height="208" alt="雪团桌宠" />
+        <img id="pet-frame" src="frames/idle/00.png?v=3" width="192" height="208" alt="咪咪桌宠" />
         <div class="pet-shadow"></div>
         <p class="hint">点击右侧按钮切换动作，或开启自动循环欣赏全部 9 个动作。</p>
       </section>
@@ -246,7 +246,7 @@
       stopLoops();
       label.textContent = `${state.label} · ${state.id}`;
       frame.src = pathFor(state.id, 0);
-      frame.alt = `雪团 - ${state.label}`;
+      frame.alt = `咪咪 - ${state.label}`;
       document.querySelectorAll(".action").forEach(btn => {
         btn.classList.toggle("active", btn.dataset.state === state.id);
       });
