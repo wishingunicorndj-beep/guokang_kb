@@ -191,7 +191,7 @@
         <h1>咪咪 · 桌宠动作预览</h1>
         <p class="subtitle">5岁英短银点小猫咪，蓝眼睛、银白绒毛、圆脸粉鼻。</p>
       </div>
-      <span class="badge"><span class="dot"></span>9/9 动作 · 去边完成</span>
+      <span class="badge"><span class="dot"></span>v4 · 9/9 动作 · 实拍绑定</span>
     </header>
     <div class="stage">
       <section class="pet-card">
@@ -204,7 +204,7 @@
         <h2>动作控制</h2>
         <button class="auto-button" id="auto-button">▶ 自动循环展示</button>
         <div class="actions" id="actions"></div>
-        <div class="note">全部 9 个动作已生成并安装。预览与 Codex 应用一致：单张图集整帧切换，节奏为官方硬编码的 110–320ms（约 6–9fps），因此动作本身带节拍感；绿幕边缘已逐帧去溢色，无蓝边 / 绿边。</div>
+        <div class="note">全部 57 帧都来自咪咪本人一张实拍：Vision 抠图 → 整猫 TPS 绑定 → 头/耳/尾分组旋转，不做腿切片，肩胸不断开。播放节奏与 Codex 应用一致（官方逐帧 110–320ms，约 6–9fps），姿态按每帧真实显示时刻采样，所以速度是匀的、不会忽快忽停。边缘已收紧白边并叠 1px 暖灰轮廓光，无绿边 / 蓝边。</div>
       </aside>
     </div>
   </div>
@@ -213,9 +213,9 @@
       { id: "idle", label: "发呆", icon: "😺", row: 0, durations: [280, 110, 110, 140, 140, 320] },
       { id: "running-right", label: "向右小跑", icon: "🐾", row: 1, durations: [120, 120, 120, 120, 120, 120, 120, 220] },
       { id: "running-left", label: "向左小跑", icon: "🐾", row: 2, durations: [120, 120, 120, 120, 120, 120, 120, 220] },
-      { id: "waving", label: "抬爪挥挥", icon: "👋", row: 3, durations: [140, 140, 140, 280] },
+      { id: "waving", label: "点头问好", icon: "👋", row: 3, durations: [140, 140, 140, 280] },
       { id: "jumping", label: "开心跳跃", icon: "✨", row: 4, durations: [140, 140, 140, 140, 280] },
-      { id: "failed", label: "委屈垂耳", icon: "🥺", row: 5, durations: [140, 140, 140, 140, 140, 140, 140, 240] },
+      { id: "failed", label: "低落垂耳", icon: "🥺", row: 5, durations: [140, 140, 140, 140, 140, 140, 140, 240] },
       { id: "waiting", label: "等你指令", icon: "🙋", row: 6, durations: [150, 150, 150, 150, 150, 260] },
       { id: "running", label: "工作专注", icon: "💻", row: 7, durations: [120, 120, 120, 120, 120, 220] },
       { id: "review", label: "认真检查", icon: "🔍", row: 8, durations: [150, 150, 150, 150, 150, 280] }
@@ -346,7 +346,7 @@
       showState(states[0], false);
       rafId = requestAnimationFrame(tick);
     };
-    sheet.src = "spritesheet.webp?v=7";
+    sheet.src = "spritesheet.webp?v=8";
   </script>
 </body>
 </html>
