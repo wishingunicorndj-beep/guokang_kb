@@ -182,28 +182,28 @@
       "row": 3,
       "column": 0,
       "used": true,
-      "nontransparent_pixels": 12898
+      "nontransparent_pixels": 11647
     },
     {
       "state": "waving",
       "row": 3,
       "column": 1,
       "used": true,
-      "nontransparent_pixels": 12967
+      "nontransparent_pixels": 11549
     },
     {
       "state": "waving",
       "row": 3,
       "column": 2,
       "used": true,
-      "nontransparent_pixels": 12827
+      "nontransparent_pixels": 11641
     },
     {
       "state": "waving",
       "row": 3,
       "column": 3,
       "used": true,
-      "nontransparent_pixels": 12775
+      "nontransparent_pixels": 11725
     },
     {
       "state": "waving",
@@ -350,42 +350,42 @@
       "row": 6,
       "column": 0,
       "used": true,
-      "nontransparent_pixels": 13116
+      "nontransparent_pixels": 11635
     },
     {
       "state": "waiting",
       "row": 6,
       "column": 1,
       "used": true,
-      "nontransparent_pixels": 13088
+      "nontransparent_pixels": 11692
     },
     {
       "state": "waiting",
       "row": 6,
       "column": 2,
       "used": true,
-      "nontransparent_pixels": 13010
+      "nontransparent_pixels": 11685
     },
     {
       "state": "waiting",
       "row": 6,
       "column": 3,
       "used": true,
-      "nontransparent_pixels": 12955
+      "nontransparent_pixels": 11652
     },
     {
       "state": "waiting",
       "row": 6,
       "column": 4,
       "used": true,
-      "nontransparent_pixels": 12984
+      "nontransparent_pixels": 11623
     },
     {
       "state": "waiting",
       "row": 6,
       "column": 5,
       "used": true,
-      "nontransparent_pixels": 13077
+      "nontransparent_pixels": 11605
     },
     {
       "state": "waiting",
@@ -462,42 +462,42 @@
       "row": 8,
       "column": 0,
       "used": true,
-      "nontransparent_pixels": 13036
+      "nontransparent_pixels": 11671
     },
     {
       "state": "review",
       "row": 8,
       "column": 1,
       "used": true,
-      "nontransparent_pixels": 13063
+      "nontransparent_pixels": 11707
     },
     {
       "state": "review",
       "row": 8,
       "column": 2,
       "used": true,
-      "nontransparent_pixels": 12839
+      "nontransparent_pixels": 11652
     },
     {
       "state": "review",
       "row": 8,
       "column": 3,
       "used": true,
-      "nontransparent_pixels": 12639
+      "nontransparent_pixels": 11585
     },
     {
       "state": "review",
       "row": 8,
       "column": 4,
       "used": true,
-      "nontransparent_pixels": 12540
+      "nontransparent_pixels": 11547
     },
     {
       "state": "review",
       "row": 8,
       "column": 5,
       "used": true,
-      "nontransparent_pixels": 12740
+      "nontransparent_pixels": 11581
     },
     {
       "state": "review",
