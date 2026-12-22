@@ -191,7 +191,7 @@
         <h1>咪咪 · 桌宠动作预览</h1>
         <p class="subtitle">5岁英短银点小猫咪，蓝眼睛、银白绒毛、圆脸粉鼻。</p>
       </div>
-      <span class="badge"><span class="dot"></span>v6 · 三基准（坐 / 站 / 端坐）</span>
+      <span class="badge"><span class="dot"></span>v4 · 9/9 动作 · 实拍绑定</span>
     </header>
     <div class="stage">
       <section class="pet-card">
@@ -204,7 +204,7 @@
         <h2>动作控制</h2>
         <button class="auto-button" id="auto-button">▶ 自动循环展示</button>
         <div class="actions" id="actions"></div>
-        <div class="note">全部 57 帧都来自咪咪本人的三张实拍：坐姿、站姿、抬头端坐，分别绑定不同动作行，后两张已做色调对齐。Vision 抠图 → 整猫 TPS 绑定 → 头/耳/尾分组旋转，不做腿切片，肩胸不断开。播放节奏与 Codex 应用一致（官方逐帧 110–320ms，约 6–9fps），姿态按每帧真实显示时刻采样，所以速度是匀的、不会忽快忽停。边缘已收紧白边并叠 1px 暖灰轮廓光，无绿边 / 蓝边。</div>
+        <div class="note">全部 57 帧都来自咪咪本人一张实拍：Vision 抠图 → 整猫 TPS 绑定 → 头/耳/尾分组旋转，不做腿切片，肩胸不断开。播放节奏与 Codex 应用一致（官方逐帧 110–320ms，约 6–9fps），姿态按每帧真实显示时刻采样，所以速度是匀的、不会忽快忽停。边缘已收紧白边并叠 1px 暖灰轮廓光，无绿边 / 蓝边。</div>
       </aside>
     </div>
   </div>
@@ -346,7 +346,7 @@
       showState(states[0], false);
       rafId = requestAnimationFrame(tick);
     };
-    sheet.src = "spritesheet.webp?v=10";
+    sheet.src = "spritesheet.webp?v=8";
   </script>
 </body>
 </html>
